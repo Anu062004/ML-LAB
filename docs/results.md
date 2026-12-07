@@ -20,8 +20,8 @@ The selected model had the highest K-Means silhouette across the tested cluster 
 
 | Segment | Employees | Share | Median career years | Median monthly income |
 | --- | --- | --- | --- | --- |
-| S1 | 1,202 | 81.8% | 8 | 4,284 |
-| S2 | 268 | 18.2% | 23 | 14,833 |
+| S1 | 1,202 | 81.8% | 8 | 4,284.50 |
+| S2 | 268 | 18.2% | 23 | 14,833.00 |
 
 Income is expressed in the dataset's units. S1 has shorter careers and lower income, while S2 has longer careers and higher income. The notebook compares additional ratings and overtime status; the clearest differences are career experience and income.
 
